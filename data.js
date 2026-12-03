@@ -1,7 +1,7 @@
 /* =========================================================
    CONTEÚDO DO PORTFÓLIO — edite aqui para atualizar o site.
    Cada projeto é um bloco. Campos vazios simplesmente não aparecem.
-   Imagens ficam em assets/img/ e vídeos em assets/video/.
+   Imagens ficam em  e vídeos em .
    ========================================================= */
 
 window.CATEGORIAS = [
@@ -14,7 +14,7 @@ window.CATEGORIAS = [
   { id: "cultural", nome: "Projetos Culturais e Acadêmicos" }
 ];
 
-const img = (n) => "assets/img/" + n + ".webp";
+const img = (n) => n + ".webp";
 
 window.PROJETOS = [
   {
@@ -61,30 +61,30 @@ window.PROJETOS = [
     papel: "Roteiro, captação e edição",
     cor: "pink",
     destaque: true,
-    capa: "assets/img/reel-arte-dos-mestres-poster.jpg",
+    capa: "reel-arte-dos-mestres-poster.jpg",
     categorias: ["audiovisual", "roteiro", "cultural"],
     contexto: "Vídeos curtos para o Instagram do CRAB que apresentam o espaço, o novo portal e os conteúdos sobre artesanato brasileiro. Cada reel parte de um briefing com tema e objetivo definidos.",
     processo: ["Roteiro", "Captação", "Edição"],
     reels: [
       {
-        video: "assets/video/reel-arte-dos-mestres.mp4",
-        poster: "assets/img/reel-arte-dos-mestres-poster.jpg",
+        video: "reel-arte-dos-mestres.mp4",
+        poster: "reel-arte-dos-mestres-poster.jpg",
         tema: "[CRAB indica] Arte dos Mestres 2024 | André Menezes",
         briefing: "Vídeo indicando um documentário disponível no Portal do CRAB",
         objetivo: "Gerar curiosidade e incentivar o público a assistir ao documentário completo",
         metricas: { views: "4.827", curtidas: "217", comentarios: "14" }
       },
       {
-        video: "assets/video/reel-novo-portal.mp4",
-        poster: "assets/img/reel-novo-portal-poster.jpg",
+        video: "reel-novo-portal.mp4",
+        poster: "reel-novo-portal-poster.jpg",
         tema: "Novo Portal do CRAB: o lugar onde você pode encontrar tudo sobre o artesanato brasileiro",
         briefing: "Vídeo apresentando o novo Portal do CRAB",
         objetivo: "Apresentar o novo portal e captar mais acessos aos diferentes materiais disponíveis",
         metricas: { views: "5.787", curtidas: "235", comentarios: "8" }
       },
       {
-        video: "assets/video/reel-visita-guiada.mp4",
-        poster: "assets/img/reel-visita-guiada-poster.jpg",
+        video: "reel-visita-guiada.mp4",
+        poster: "reel-visita-guiada-poster.jpg",
         tema: "Visita guiada pelo conjunto arquitetônico do CRAB",
         briefing: "Vídeo falando sobre a visita guiada pelo prédio do CRAB",
         objetivo: "Apresentar a visita guiada e captar mais visitantes",
